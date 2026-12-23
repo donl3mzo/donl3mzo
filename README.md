@@ -4,8 +4,7 @@ I'm a 1st-year Computer Engineering student at KNUST (Kwame Nkrumah University o
 • 🔭 Currently learning: C/C++ programming, Linear Algebra, and basic electronics.
 • 🌱 Next up: Python, Embedded Systems, and TinyML (running machine learning models on microcontrollers like the ESP32-S3).
 • 💡 Interests: Edge AI, Embedded Computer Vision, IoT, and building low-power tech solutions.
-• 📫 Connect with me: LinkedIn:www.linkedin.com/in/
-louismorrison
+• 📫 Connect with me: LinkedIn:www.linkedin.com/in/louismorrison
 Vanity URL name
 | Email: luikinhg1@gmail.com
 
